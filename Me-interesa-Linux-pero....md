@@ -17,4 +17,4 @@ Si eres una persona aficionada al dibujo y/o diseño gráfico, es muy probable q
 - [DaVinci](https://www.blackmagicdesign.com/products/davinciresolve) (Editor de Videos)
 - [KdenLive](https://kdenlive.org/es/) (Editor de Videos)
 
-Si eres gamer, no te recomendamos cambiarte por completo a Linux (por ejemplo ninguna distro corre Valorant, debido al Vanguard), puedes intentar usar una instalación dual (Dual Booting) como hablamos en la sección de [Instalación](Formas-de-Instalación.md) que otras.
+Si eres gamer, no te recomendamos cambiarte por completo a Linux (por ejemplo ninguna distro corre Valorant, debido al Vanguard), puedes intentar usar una instalación dual (Dual Booting) como hablamos en la sección de [Instalación](Formas-de-Instalación) que otras.
