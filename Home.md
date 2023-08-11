@@ -1,5 +1,5 @@
 <h1 align="center">
-    <img src="./resources/banner.webp" width="400px" style="display: inline;">
+    <img src="resources/banner.webp" width="400px" style="display: inline;">
     <h1 align="center" style="font-style:italic;">Linux para dummies</h1>
     <h5 align="center">
     <i style="color:grey;">Todo lo que tienes que saber</i>
