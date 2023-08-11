@@ -13,7 +13,7 @@ Bienvenido a Linux! El mejor sistema operativo del mundo! Si no sabes qué es Li
 
 
 
-![](/home/smaugthur/Documents/Linux-Guide.wiki/resources/88eeeaff8523fa9e5505cb0c9cd04682fb118062_2000x2000.webp)
+![](./resources/88eeeaff8523fa9e5505cb0c9cd04682fb118062_2000x2000.webp)
 
 ## Alguna duda?
 
