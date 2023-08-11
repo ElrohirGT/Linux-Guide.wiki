@@ -1,4 +1,4 @@
-# Formas de Instalarlo
+# Formas de Instalación
 
 ## Instalación
 
