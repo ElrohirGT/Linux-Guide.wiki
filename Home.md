@@ -6,7 +6,7 @@
     </h5>
 </h1>
 
-Bienvenido a Linux! El mejor sistema operativo del mundo! Si no sabes qué es Linux puedes dirigirte a [¿Qué es Linux?](¿Qué-es-Linux%3F.md).
+Bienvenido a Linux! El mejor sistema operativo del mundo! Si no sabes qué es Linux puedes dirigirte a [¿Qué es Linux?](¿Qué-es-Linux%3F).
 
 ## Tabla de contenidos
 
