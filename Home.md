@@ -1,19 +1,37 @@
 <h1 align="center">
-    <img src="./resources/dfadf.png" width="200px" style="display: inline;">
+    <img src="./resources/88eeeaff8523fa9e5505cb0c9cd04682fb118062_2000x200
+0.webp" width="400px" style="display: inline;">
     <h1 align="center" style="font-style:italic;">Linux para dummies</h1>
     <h5 align="center">
     <i style="color:grey;">Todo lo que tienes que saber</i>
     </h5>
 </h1>
 
-
-Bienvenido a Linux! El mejor sistema operativo del mundo! Si no sabes qué es Linux puedes leerte nuestra pequeña introducción en: [¿Qué es Linux?](What_is_Linux.md). Para el resto de la guía supondremos que te has leído la introducción o que ya conoces el lingo y un poco del mundo de Linux.
+Bienvenido a Linux! El mejor sistema operativo del mundo! Si no sabes qué es Linux puedes 
 
 ## Tabla de contenidos
 
+- ¿Qué es Linux?
+  
+  - Distros
+  
+  - Manejador de paquetes
+  
+  - Comandos basicos de terminal
 
+- Me interesa Linux pero...
+  
+  - Razones para usar linux
+  
+  - Alternativas a tus programas cotidianos
 
-![](./resources/88eeeaff8523fa9e5505cb0c9cd04682fb118062_2000x2000.webp)
+- Distros recomendadas
+
+- Comos instalarlo
+  
+  - Maquina Virtual
+  
+  - Dual-boot
 
 ## Alguna duda?
 
