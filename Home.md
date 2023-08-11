@@ -1,21 +1,10 @@
-<p align="center">
-<table style="margin-left: auto; margin-right: auto;">
-  <tr>
-<td valign="center">
-       <img src="./resources/Apple_logo_black.png" width="150px">
-</td>
-
-<td valign="center">
-    <h1 align="center">
-        <h1 style="font-style:italic;">Linux</h1>
-        <h5 >
-            <i style="color:grey;">Para usuarios de Mac</i>
-        </h5>
-</td>
-  </tr>
-</table>
-</p>
-
+<h1 align="center">
+    <img src="./resources/dfadf.png" width="200px" style="display: inline;">
+    <h1 align="center" style="font-style:italic;">Linux para dummies</h1>
+    <h5 align="center">
+    <i style="color:grey;">Todo lo que tienes que saber</i>
+    </h5>
+</h1>
 
 
 Bienvenido a Linux! El mejor sistema operativo del mundo! Si no sabes qué es Linux puedes leerte nuestra pequeña introducción en: [¿Qué es Linux?](What_is_Linux.md). Para el resto de la guía supondremos que te has leído la introducción o que ya conoces el lingo y un poco del mundo de Linux.
