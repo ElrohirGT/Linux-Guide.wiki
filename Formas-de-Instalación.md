@@ -18,6 +18,37 @@ Si estas en esta sección es porque deseas instalar Linux de forma [Dual Booting
 
 Es necesario que la USB que desees utilizar para volverla un Booting Device no tenga archivos que te importen, pues la conversión a un Booting Device los eliminará y no los podrás recuperar. Es importante notar que, después de la instalación, la USB puede ser regresada a su estado original y puede seguir siendo usada como cualquier USB normal, solo sigue los pasos de la sección [Regresar la USB booteable a la normalidad](#regresar-la-usb-booteable-a-la-normalidad)
 
+Para crear una booting USB se necesita una USB, no necesita tener mucho almacenamiento, con 4-8GB es más que suficiente para la mayoría de distros, asegúrate que sea como mínimo un poco más grande que el .ISO que descargaste de tu distro. Hay varios programas que se pueden utilizar para crear un disco booteable:
+* **Windows**: [Rufus](https://rufus.ie/en/) es el programa que mejor nos ha funcionado, es fácil de usar y no tiene virus.
+* **Mac**: [Balena Etcher](https://etcher.balena.io/) es un programa muy sencillo pero útil, funciona perfecto en Mac aunque en Windows es posible que no funcione.
+
+### Balena Etcher
+Para crear el disco usando [Balena Etcher](https://etcher.balena.io/) sigue los siguientes pasos:
+1. Selecciona la opción "Flash from file" y selecciona el .ISO de tu distro que descargaste.
+![Balena Etcher flash from file](resources/balena_etcher_1.png)
+
+2. Selecciona tu USB de la lista de USB's.
+![Balena Etcher USB list](resources/balena_etcher_2.png)
+
+3. Da click a FLASH!.
+
+Listo! Ya tienes una USB booting device desde la cual puedes comenzar a instalar Linux.
+
+### Rufus
+Para crear el disco usando [Rufus](https://rufus.ie/en/) sigue los siguientes pasos:
+1. Selecciona el USB que quieres volver un bootable device.
+![Rufus USB list](resources/rufus_1.png)
+
+2. Selecciona la opción de "Disk or ISO image" y da click en el botón de "SELECT" de la derecha.
+![Rufus ISO selection](resources/rufus_2.png)
+
+3. Una vez seleccionada la ISO, presiona el botón de start.
+![Rufus done](resources/rufus_3.png)
+
+Listo! Tu USB se está convirtiendo en un dispositivo desde el cual puedes instalar Linux.
+
+Ahora que tienes tu booting device necesitas iniciar el proceso de instalación de Linux. Para esto puedes ir a las secciones de [Dual Booting](#dual-booting) o [Reemplazo total del sistema](#reemplazo-total-del-sistema) las cuales necesitan de este dispositivo para funcionar.
+
 ## Dual Booting
 
 ## Virtual Machine
