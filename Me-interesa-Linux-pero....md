@@ -1,5 +1,3 @@
-# Me interesa Linux pero 😖...
-
 ## Razones para usar linux
 
 - Mejor rendimiento del computador (depende de la distro elegida): De forma general, Linux utiliza menos recursos para funcionar que Windows o Mac. Aunque algunas distros y configuraciones de escritorio utilizan más que otras.
