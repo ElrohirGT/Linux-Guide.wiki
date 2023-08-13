@@ -1,5 +1,3 @@
-# Distros Recomendadas
-
 Como se mencionó en la sección [¿Qué es Linux?](¿Qué-es-Linux%3F), existen varias distros de Linux, cada una con un público objetivo en mente. A continuación te introducimos a algunas distros y recomendacioens personales:
 
 - [Ubuntu](https://ubuntu.com/): La distro más popular y amigable para usuarios nuevos a Linux. Por esto mismo es la más recomendada para principiantes. Eventualmente conforme aprendas más sobre este mundo y cómo funciona tu ordenador, es posible que cambies a una distro más avanzada, aunque no hay ningún problema con usar simplemente Ubuntu!
