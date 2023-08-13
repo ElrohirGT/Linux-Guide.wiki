@@ -11,7 +11,7 @@ En las imágenes inferiores puedes ver una comparación de una instalación de W
 
 **Linux**
 
-Pantalla de inicio de sesión de la [distro](#¿qué-es-una-distro%3F) Arch (veremos que es una distro más adelante)
+Pantalla de inicio de sesión de la [distro](#qué-es-una-distro) Arch (veremos que es una distro más adelante)
 ![Linux Basic Arch login screen](resources/arch_login.png)
 
 **MacOS**
