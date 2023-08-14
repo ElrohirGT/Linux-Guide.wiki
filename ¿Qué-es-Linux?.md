@@ -46,12 +46,15 @@ Existen varios tipos, tu distro generalmente viene con alguno de estos ya preins
 A continuación te presentamos algunos entornos de escritorio que existen en Linux:
 
 [**KDE Plasma**](https://kde.org/es/plasma-desktop/)
+
 ![KDE Plasma desktop](resources/kde_plasma.png)
 
 [**GNOME**](https://www.gnome.org/)
+
 ![GNOME](resources/gnome.webp)
 
 [**MATE**](https://mate-desktop.org/)
+
 ![MATE](resources/mate.png)
 
 Hay muchos más, algunos permiten más configuraciones que otros. Te recomendamos explorar para poder encontrar cuál de todos te gusta más!
