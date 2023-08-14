@@ -73,6 +73,25 @@ Después de haber realizado lo indicado en la sección de [Instalación](#Instal
 
 
 ## Reemplazo Total del Sistema
+**ADVERTENCIA**: Este proceso borrará todos los archivos que tengas dentro de tu sistema operativo, pues consiste en borrar Windows o MacOS de tu computadora e instalar Linux en su lugar. Por se recomienda realizar una backup por lo menos de archivos personales.
+
+Una vez se tenga la [memoria booteable](#creacion-del-booting-device) y la backup de los archivos de tu sistema podemos iniciar con el proceso:
+1. Apaga tu computadora y conecta la [memoria booteable](#creacion-del-booting-device).
+2. Enciende la computadora y entra a la BIOS. El proceso para entrar a la BIOS cambia de computadora a computadora.
+
+Ten mucho cuidado al momento de cambiar cosas en la BIOS, las configuraciones expuestas en este programa afectan directamente el funcionamiento de tu computadora. No te recomendamos cambiar cosas sin una buena razón para hacerlo.
+    - Windows: Para Windows, dependiendo del fabricante se puede ingresar a la BIOS manteniendo apachado f12 o f2 mientras la computadora se enciende. Puede que aveces sea f10. Busca las instrucciones según tu computadora.
+    - Mac: 
+
+3. Si estás en Windows, desactiva el **Secure Boot**. Con esta opción activada Windows no permite que la computadora encienda con el linux que instalaste en la máquina booteable.
+4. Si realizaste los pasos anteriores correctamente, tu computadora debería de haber iniciado en el booting manager de la distro de Linux que instalaste. Es posible que se vea algo así:
+![Grub boot window](resources/grub_screen.webp)
+
+Si en su lugar iniciaste en Windows o Mac, por favor regresa a los pasos anteriores y revisa que los hayas realizado correctamente.
+
+5. Selecciona la opción de Ubuntu o de la distro que seleccionaste.
+
+6. Sigue los pasos del instalador, estos variarán dependiendo de la distro. Recuerda que como quieres reemplazar el sistema de tu computadora debes seleccionar el disco principal de tu computadora en lugar de alguna USB externa o disco externo que tengas conectada.
 
 ## Regresar la USB booteable a la normalidad
 
