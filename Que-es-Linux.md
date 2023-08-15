@@ -6,7 +6,7 @@ Ahora que ya sabemos qué es Linux y por qué es seguro, te explicaremos algunos
 
 Un sistema operativo es a grandes rasgos un software que se encarga de proveer una plataforma que una el hardware de tu computadora con las aplicaciones que va a correr. Estas aplicaciones pueden ser instaladas por tí (como lo son Discord o Chrome) o pueden venir preinstaladas con tu sistema operativo.
 
-Linux en sí mismo, está diseñado para ser lo más extensible y general posible,** por lo que por defecto no trae más que lo estrictamente necesario para funcionar.** Esto quiere decir que una instalación de Linux puro tiene un look muy distinto del que podrías estar acostumbrado si solamente has usado Windows y MacOS.
+Linux en sí mismo, está diseñado para ser lo más extensible y general posible, **por lo que por defecto no trae más que lo estrictamente necesario para funcionar.** Esto quiere decir que una instalación de Linux puro tiene un look muy distinto del que podrías estar acostumbrado si solamente has usado Windows y MacOS.
 
 En las imágenes inferiores puedes ver una comparación de una instalación de Windows, MacOS y Linux en su estado _más natural_.
 
