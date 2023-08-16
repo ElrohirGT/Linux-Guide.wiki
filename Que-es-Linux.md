@@ -78,8 +78,6 @@ Programa fundamental del [Desktop Environment](%C2%BFqu%C3%A9-es-un-desktop-envi
 * **Tiling Window Managers (Administradores de ventana de tipo mosaico)**: Administran la posición y tamaño de las ventanas por tí, su objetivo es que uses el 100% de tu pantalla sin importar cuáles o cuántas ventanas tengas abiertas al mismo tiempo, además de <u>ser más rapidos consumir menos recursos</u>.
 * **Floating Window Managers (Administradores de ventana de tipo flotante)**: Las ventanas flotan una sobre otras, el administrador de ventanas de Windows y MacOS es de este tipo, por lo que ya estarás familiarizado sobre su funcionamiento.
 
-
-
 Hay algunos Window Managers híbridos, que te permiten usar algunas ventanas de manera flotante o incluso, cambiar totalmente a modo flotante según tu desees, las posibilidades son ilimitadas!
 
 ![](./resources/window_manager2.webp)

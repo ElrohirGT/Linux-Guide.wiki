@@ -2,7 +2,7 @@ Bienvenido! Apreciamos que quieras contribuir a esta guía, por favor te recomen
 
 ## Links 📌
 
-Si en algun punto escribse sobre:
+Si en algún punto escribes sobre:
 
 - Tecnologías o programas
 

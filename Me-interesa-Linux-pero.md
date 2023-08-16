@@ -1,13 +1,30 @@
-## Razones para usar linux
+## Razones para usar Linux
 
-- Mejor rendimiento del computador (depende de la distro elegida): De forma general, Linux utiliza menos recursos para funcionar que Windows o Mac. Aunque algunas distros y configuraciones de escritorio utilizan más que otras.
-- Personalización ilimitada: Linux es un sistema operativo altamente personalizable. Lo mejor de todo es que no necesitas configurar todo desde 0, puedes incluso copiar la configuración de alguien más y solo cambiarle lo que necesitas para hacerla tuya. Por ejemplo:
+Puede ser complicado dar el paso, al no ser algo que veas que mucha gente use, pero te aseguramos tiene ventajas interesante :3
 
-<blockquote class="reddit-embed-bq" style="height:500px" data-embed-height="500">      <a href="https://www.reddit.com/r/unixporn/comments/15ajasd/hyprland_nixos_catppuccin/">[Hyprland] NixOS + Catppuccin</a><br> by      <a href="https://www.reddit.com/user/ledmine">u/ledmine</a> in      <a href="https://www.reddit.com/r/unixporn/">unixporn</a>    </blockquote>
+- [x] **Mejor rendimiento** 📈
+  
+  De forma general, Linux utiliza menos recursos para funcionar que Windows o Mac. Aunque algunas distros y configuraciones de escritorio utilizan más que otras.
 
-<blockquote class="reddit-embed-bq" style="height:500px" data-embed-height="500">      <a href="https://www.reddit.com/r/unixporn/comments/15owp5j/hyprland_waybar_rosepine/">[ Hyprland + Waybar + RosePine ]</a><br> by      <a href="https://www.reddit.com/user/KomyDaTb">u/KomyDaTb</a> in      <a href="https://www.reddit.com/r/unixporn/">unixporn</a>    </blockquote>
+- [x] **No virus** 🦠
+  
+  Al ser utilizado tambien en servidores, muchas empresas y personas aficionadas velan por resolver fallos de seguridad de linux. Además que los hackers no suelen molestarse en hacer virus que corran en Linux jaja.
 
-<blockquote class="reddit-embed-bq" style="height:500px" data-embed-height="500">      <a href="https://www.reddit.com/r/unixporn/comments/146j8gx/hyprland_waydroid_is_amazing_feat_my_custom/">[Hyprland] Waydroid is amazing feat. my custom wallpaper picker and kitty mpv build</a><br> by      <a href="https://www.reddit.com/user/SweetBabyAlaska">u/SweetBabyAlaska</a> in      <a href="https://www.reddit.com/r/unixporn/">unixporn</a>    </blockquote>
+- [x] **Aprendizaje** 🎓
+  
+  Usarlo te enseñara mucho sobre como funcionan sistemas operativos. Y podrás usar estos conocimientos para resolver problemas que tengas en otros OS.
+
+- [x] **Personalización ilimitada** 💅
+  
+  Linux es un sistema operativo altamente personalizable. Lo mejor de todo es que no necesitas configurar todo desde 0, puedes incluso copiar la configuración de alguien más y solo cambiarle lo que necesitas para hacerla tuya
+
+**Ejemplos de Linux super personalizados**:
+
+| Distro                                                                                                                 | Foto                                                                                              |
+|:----------------------------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------:|
+| [[Hyprland] NixOS + Catppuccin](https://www.reddit.com/r/unixporn/comments/15ajasd/hyprland_nixos_catppuccin/)         | <img src="./resources/LinuxPerzonalization/Hyprland.png" title="" alt="Hyprland.png" width="334"> |
+| [[ Hyprland + Waybar + RosePine ]](https://www.reddit.com/r/unixporn/comments/15owp5j/hyprland_waybar_rosepine/)       | <img title="" src="./resources/LinuxPerzonalization/Hyprland2.png" alt="" width="328">            |
+| [[Hyprland] Waydroid](https://www.reddit.com/r/unixporn/comments/146j8gx/hyprland_waydroid_is_amazing_feat_my_custom/) | <img src="./resources/LinuxPerzonalization/Hyprland3.png" title="" alt="" width="324">            |
 
 ## Alternativas a los programas cotidianos
 
@@ -16,10 +33,10 @@ Para la persona promedio, la mayor desventaja que supone el cambiarse a Linux es
 - [Google docs](https://www.google.com/docs/about/), [sheets](https://www.google.com/sheets/about/) y [slides](https://www.google.com/slides/about/).
 - [OnlyOffice](https://www.onlyoffice.com/es/).
 
-Si eres una persona aficionada al dibujo y/o diseño gráfico, es muy probable que tengas que buscar algún programa alternativo que soporte Linux. Algunos que recomendamos son:
+❗️**Importante:** Si haces diseño gráfico o edición de video lígera, existen buenas alternativas gratis, pero para cosas más serias Windows y Mac siguen llevando la delantera. Algunos que recomendamos son :
 
 - [Krita](https://krita.org/es/) (Entorno de dibujo)
 - [DaVinci](https://www.blackmagicdesign.com/products/davinciresolve) (Editor de Videos)
 - [KdenLive](https://kdenlive.org/es/) (Editor de Videos)
 
-Si eres gamer, no te recomendamos cambiarte por completo a Linux (por ejemplo ninguna distro corre Valorant, debido al Vanguard), puedes intentar usar una instalación dual (Dual Booting) como hablamos en la sección de [Instalación](Formas-de-Instalación) que otras.
+❗️**Importante:** Si eres gamer, no te recomendamos cambiarte por completo a Linux (por ejemplo ninguna distro corre Valorant, debido al Vanguard), puedes intentar usar una instalación dual (Dual Booting) como hablamos en la sección de [Instalación](Formas-de-Instalación) que otras.
