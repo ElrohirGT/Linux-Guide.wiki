@@ -10,9 +10,9 @@ Bienvenido a Linux! El mejor sistema operativo del mundo! Si no sabes qué es Li
 
 ## Tabla de contenidos
 
-- [🐧 ¿Qué es Linux ?](https://github.com/ElrohirGT/Linux-Guide/wiki/Que-es-Linux)
+- [🐧 ¿Qué es Linux ?](./Que-es-Linux)
   
-  - [¿Qué es un sistema operativo?](https://github.com/ElrohirGT/Linux-Guide/wiki/Que-es-Linux#qu%C3%A9-es-un-sistema-operativo)
+  - [¿Qué es un sistema operativo?](./Que-es-Linux#qu%C3%A9-es-un-sistema-operativo)
   
   - [¿Qué es una Distro?](https://github.com/ElrohirGT/Linux-Guide/wiki/Que-es-Linux#qu%C3%A9-es-una-distro)
   
