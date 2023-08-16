@@ -12,7 +12,7 @@ Si en algún punto escribes sobre:
 
 Intenta poner links SIEMPRE que puedas, esto hará mucho más fácil navegar la wiki. Aquí un buen ejemplo:
 
-> El sistema operativo [Linux](¿Qué-es-Linux%3F) tiene varias [distros](¿Qué-es-Linux%3F#qué-es-una-distro), entre ellas [NixOS](https://nixos.org/) es una especialmente diseñada para ser estable y reproducible, lo que la hace ideal para programadores.
+> El sistema operativo [Linux](./Que-es-Linux) tiene varias [distros](./Que-es-Linux#qu%C3%A9-es-una-distro), entre ellas [NixOS](https://nixos.org/) es una especialmente diseñada para ser estable y reproducible, lo que la hace ideal para programadores.
 
 ## Multimedia 💾
 
