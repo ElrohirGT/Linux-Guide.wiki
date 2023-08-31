@@ -15,8 +15,6 @@ Como se mencionó en la sección [¿Qué es Linux?](¿Qué-es-Linux%3F), existen
 | [Manjaro](https://manjaro.org/)      | Se siente muy parecido a Windows. Pero sumamente customizable y ligero. Si quieres aprovecharla al máximo tendrás que aprender a usar archivos de configuración. | <img src="./resources/Distros/Logo-manjaro.png" title="" alt="" width="152">   |
 | [Endevour](https://endeavouros.com/) | Igual de versatil que Manjaro, con la diferencia que Endevour ya cuenta con varios programas instalados que lo hacen muy estético.                               | <img src="./resources/Distros/Logo-endevour.webp" title="" alt="" width="160"> |
 
-
-
 ### Avanzadas
 
 | Distro                               | Info                                                                                                                                                                                                                                                                                                                                                   |                                                                            |
