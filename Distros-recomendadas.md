@@ -6,7 +6,7 @@ Como se mencionó en la sección [¿Qué es Linux?](¿Qué-es-Linux%3F), existen
 | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------- |
 | [Ubuntu](https://ubuntu.com/)        | Sin duda la distro más popular de Linux, y una muy recomendada para dar tus primero pasos.                                                                                                       | <img title="" src="./resources/Distros/Logo-Ubuntu.png" alt="" width="230"> |
 | [Fedora](https://fedoraproject.org/) | Es la distro padre de Ubuntu, de hecho muchas distros son derivadas de Fedora. Asi que si sabes usar Fedora, muchas distros te serán sencillas, además que respeta más tu privacidad que Ubuntu. | <img title="" src="./resources/Distros/Logo-fedora.png" alt="" width="155"> |
-| [Mint](https://linuxmint.com/)       | Sumamente ligera, si tienes una computadora vieja, linux mint es una buena opción para darle una 2nda vida.                                                                                      | ![](./resources/Distros/Logo_Mint.png)                                      |
+| [Mint](https://linuxmint.com/)       | Sumamente ligera, si tienes una computadora vieja, linux mint es una buena opción para darle una 2nda vida.                                                                                      | <img src="./resources/Distros/Logo_Mint.png" title="" alt="" width="176">   |
 
 ### Moderadas
 
