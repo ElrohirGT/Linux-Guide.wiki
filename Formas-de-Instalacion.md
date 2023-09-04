@@ -1,8 +1,8 @@
 Existen MUCHAS maneras de usar Linux, y la mayor diferencia radica en DONDE quieres instalar Linux:
 
-| Lugar 📁            | Técnica 🔨                                                    |                                                                                                                                                                                          |
+| Lugar 📁            | Técnica 🔨                                                    |                                                                                                                                                                                          |
 | ------------------- | ------------------------------------------------------------- |:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Una PC completa     | [**Reemplazo del OS original**](#reemplazo-total-del-sistema) | Reemplazas el sistema operativo de tu computadora por Linux, no recomendado para principiantes pues una vez se realiza *no hay marcha atrás* :O                                          |
+| Una PC completa     | [**Reemplazo del OS original**](#reemplazo-total-del-sistema) | Reemplazas el sistema operativo de tu computadora por Linux, no recomendado para principiantes pues una vez se realiza *no hay marcha atrás* :O                                          |
 | Una partición de PC | [**Dual Booting**](#dual-booting)                             | Lo mejor de ambos mundos, puedes usar Linux cuando quieras sin perder tu sistema operativo original, así puedes regresar cuando gustes a tu entorno conocido.                            |
 | Dentro de otro OS   | [**VM (Virtual Machine)**](#virtual-machine)                  | Consiste en emular un OS, dentro de otro. Recomendable para probar una Distro o ver de qué va esto de Linux, no la recomendamos para uso diario o prolongado por más de unos pocos días. |
 
@@ -63,7 +63,20 @@ Para crear el disco usando [Rufus](https://rufus.ie/en/) sigue los siguientes pa
 Ahora que tienes tu booting device necesitas **iniciar el proceso de instalación de Linux.** Para esto puedes ir a las secciones de [Dual Booting](#dual-booting) o [Reemplazo total del sistema](#reemplazo-total-del-sistema) las cuales necesitan de este dispositivo para funcionar.
 
 ## Dual Booting
+### Crear tu particion 
+El primer paso para poder hacer un dualbooting en tu pc es crear una particion en tu disco donde puedas instalar Ubuntu, para crear dicha particion debes seguir los siguientes pasos.
+1. Usa el buscador de Windows e ingresa la palabra "particiones", de las opciones desplegadas elige la opcion "Crear y formatear particiones del disco. ![Imagen](./resources/DB/DB1.jpeg)
+2. Cuando se despliegue la siguiente ventana, debes identificar tu disco duro (en la mayoria de computadoras se llama disco 0). ![Imagen](./resources/DB/db1.png)
+3. Despues de identificar tu disco principal debes de hacer click en la seccion de mayor tamaño (en GB) y haz click derecho encima de ella, de las opciones seleccionadas elige la que tiene nombre de "reducir volumen". ![Imagen](./resources/DB/db2.png)
+4. En esta ventana debes de elegir la cantidad de GB que deseas darle a tu nuevo sistema Ubuntu, lo mas recomendable es de 45GB o superior, si no sabes cuantos MB son un GB, puedes usar un conversor en linea para darle el espacio que tu desees. 
+5. Este paso es solamente para algunos usuarios a los cuales no les deja poner la cantidad deseada de GB aunque si tengan esa cantidad disponible, puede que este video de como usar UltraDefrag te pueda ayudar https://www.youtube.com/watch?v=OYs8If8wIpk&t=352s.
+6. Ahora que ya tienes el volumen reducido deberias de poder ver un espacio en el disco 0 con el texto "no asignado", como en la siguiente imagen.   
+ ![Imagen](./resources/DB/db4.png)
+7. Ya tienes tu particion creada para poder instalar tu sistema Ubuntu o la distro que tu hayas elegido.
+### Entrar en la memoria booteable desde BIOS
+Cuando ya hayas creado tu USB booteable siguiendo las instrucciones de [Creación del booting device](##Creación-del-Booting-Device), puedes seguir los siguientes pasos para entrar en ella y comenzar con la instalacion de Ubuntu.
 
+1. Apaga tu PC y espera unos segundos para 
 ## Virtual Machine
 
 ### Procedimiento para MacBook
